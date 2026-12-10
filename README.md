@@ -1,6 +1,5 @@
-# my-first-project
-my first git hub project
-hello
-iam learning git hub.
-this is my first project.
-thank you!
+MY FIRST PROJECT
+HELLO!
+IAM LEARNING GIT HUB.
+THIS IS MY FIRST PROJECT.
+THANK YOU!
